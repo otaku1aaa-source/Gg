@@ -1,0 +1,6 @@
+{
+  "name": "PulseReel",
+  "description": "Offline vertical Reels video player and MP3 music studio with equalizer, subtitles, audio extraction, trimming, playlists, and custom themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
